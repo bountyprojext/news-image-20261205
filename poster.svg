@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- One-day world news poster, hand-authored. Cream broadsheet ground, ink-navy masthead,
+       six story cards in a 2x3 grid, an also-today strip and a source line. -->
+  <rect width="1024" height="1024" fill="#f4efe3"/>
+
+  <!-- Masthead -->
+  <rect width="1024" height="152" fill="#14213d"/>
+  <rect y="152" width="1024" height="6" fill="#c8102e"/>
+  <text x="512" y="44" text-anchor="middle" font-family="'DejaVu Sans',sans-serif" font-size="21" font-weight="bold" letter-spacing="7" fill="#f2c14e">THE WORLD IN ONE DAY</text>
+  <text x="512" y="106" text-anchor="middle" font-family="'DejaVu Serif',serif" font-size="57" font-weight="bold" fill="#ffffff">Saturday 5 December 2026</text>
+  <text x="512" y="136" text-anchor="middle" font-family="'DejaVu Sans',sans-serif" font-size="19" fill="#c9d4ea">Six stories that defined the day — and three more you should know</text>
+
+  <!-- ============ ROW 1 ============ -->
+  <!-- Card 1: Pakistan -->
+  <g>
+    <rect x="28" y="176" width="476" height="226" rx="14" fill="#ffffff" stroke="#d8d0ba" stroke-width="2"/>
+    <rect x="28" y="176" width="476" height="10" rx="5" fill="#b3392e"/>
+    <rect x="48" y="198" width="238" height="30" rx="15" fill="#b3392e"/>
+    <text x="167" y="219" text-anchor="middle" font-family="'DejaVu Sans',sans-serif" font-size="15" font-weight="bold" letter-spacing="0.5" fill="#ffffff">PAKISTAN · BALOCHISTAN</text>
+    <text x="484" y="226" text-anchor="end" font-family="'DejaVu Serif',serif" font-size="34" font-weight="bold" fill="#b3392e">8 killed</text>
+    <text x="48" y="272" font-family="'DejaVu Serif',serif" font-size="29" font-weight="bold" fill="#14213d">Gunmen storm copper-gold</text>
+    <text x="48" y="308" font-family="'DejaVu Serif',serif" font-size="29" font-weight="bold" fill="#14213d">mine, seize 30 hostages</text>
+    <text x="48" y="340" font-family="'DejaVu Sans',sans-serif" font-size="19.5" fill="#333a45">Separatists rammed Barrick's Reko Diq camp;</text>
+    <text x="48" y="367" font-family="'DejaVu Sans',sans-serif" font-size="19.5" fill="#333a45">1 Australian, 2 South Africans and 5 Pakistanis</text>
+    <text x="48" y="394" font-family="'DejaVu Sans',sans-serif" font-size="19.5" fill="#333a45">died. Over 950 workers were evacuated.</text>
+  </g>
+
+  <!-- Card 2: China -->
+  <g>
+    <rect x="520" y="176" width="476" height="226" rx="14" fill="#ffffff" stroke="#d8d0ba" stroke-width="2"/>
+    <rect x="520" y="176" width="476" height="10" rx="5" fill="#d97706"/>
+    <rect x="540" y="198" width="168" height="30" rx="15" fill="#d97706"/>
+    <text x="624" y="219" text-anchor="middle" font-family="'DejaVu Sans',sans-serif" font-size="15" font-weight="bold" letter-spacing="0.5" fill="#ffffff">CHINA · FUJIAN</text>
+    <text x="976" y="226" text-anchor="end" font-family="'DejaVu Serif',serif" font-size="34" font-weight="bold" fill="#d97706">26 dead</text>
+    <text x="540" y="272" font-family="'DejaVu Serif',serif" font-size="29" font-weight="bold" fill="#14213d">Tunnel fire traps a bus</text>
+    <text x="540" y="308" font-family="'DejaVu Serif',serif" font-size="29" font-weight="bold" fill="#14213d">in choking smoke</text>
+    <text x="540" y="340" font-family="'DejaVu Sans',sans-serif" font-size="19.5" fill="#333a45">A truck's tyres caught fire 600 m from the</text>
+    <text x="540" y="367" font-family="'DejaVu Sans',sans-serif" font-size="19.5" fill="#333a45">Jikeng tunnel exit near midnight, trapping</text>
+    <text x="540" y="394" font-family="'DejaVu Sans',sans-serif" font-size="19.5" fill="#333a45">58 vehicles. Five people were detained.</text>
+  </g>
+
+  <!-- ============ ROW 2 ============ -->
+  <!-- Card 3: Hormuz -->
+  <g>
+    <rect x="28" y="416" width="476" height="226" rx="14" fill="#ffffff" stroke="#d8d0ba" stroke-width="2"/>
+    <rect x="28" y="416" width="476" height="10" rx="5" fill="#0e6e8c"/>
+    <rect x="48" y="438" width="212" height="30" rx="15" fill="#0e6e8c"/>
+    <text x="154" y="459" text-anchor="middle" font-family="'DejaVu Sans',sans-serif" font-size="15" font-weight="bold" letter-spacing="0.5" fill="#ffffff">STRAIT OF HORMUZ</text>
+    <text x="484" y="466" text-anchor="end" font-family="'DejaVu Serif',serif" font-size="34" font-weight="bold" fill="#0e6e8c">crew safe</text>
+    <text x="48" y="512" font-family="'DejaVu Serif',serif" font-size="29" font-weight="bold" fill="#14213d">Tanker hit off Fujairah;</text>
+    <text x="48" y="548" font-family="'DejaVu Serif',serif" font-size="29" font-weight="bold" fill="#14213d">F-16 pilot rescued at sea</text>
+    <text x="48" y="580" font-family="'DejaVu Sans',sans-serif" font-size="19.5" fill="#333a45">A projectile set a tanker ablaze 18 nautical</text>
+    <text x="48" y="607" font-family="'DejaVu Sans',sans-serif" font-size="19.5" fill="#333a45">miles east of Fujairah. A drone boat pulled</text>
+    <text x="48" y="634" font-family="'DejaVu Sans',sans-serif" font-size="19.5" fill="#333a45">the downed US pilot from the water alive.</text>
+  </g>
+
+  <!-- Card 4: Nigeria -->
+  <g>
+    <rect x="520" y="416" width="476" height="226" rx="14" fill="#ffffff" stroke="#d8d0ba" stroke-width="2"/>
+    <rect x="520" y="416" width="476" height="10" rx="5" fill="#7a3b12"/>
+    <rect x="540" y="438" width="196" height="30" rx="15" fill="#7a3b12"/>
+    <text x="638" y="459" text-anchor="middle" font-family="'DejaVu Sans',sans-serif" font-size="15" font-weight="bold" letter-spacing="0.5" fill="#ffffff">NIGERIA · PLATEAU</text>
+    <text x="976" y="466" text-anchor="end" font-family="'DejaVu Serif',serif" font-size="34" font-weight="bold" fill="#7a3b12">30+ killed</text>
+    <text x="540" y="512" font-family="'DejaVu Serif',serif" font-size="29" font-weight="bold" fill="#14213d">Armed men raid villages,</text>
+    <text x="540" y="548" font-family="'DejaVu Serif',serif" font-size="29" font-weight="bold" fill="#14213d">burn homes and churches</text>
+    <text x="540" y="580" font-family="'DejaVu Sans',sans-serif" font-size="19.5" fill="#333a45">At least 30 people died in Barkin Ladi and</text>
+    <text x="540" y="607" font-family="'DejaVu Sans',sans-serif" font-size="19.5" fill="#333a45">dozens of houses were torched, a youth</text>
+    <text x="540" y="634" font-family="'DejaVu Sans',sans-serif" font-size="19.5" fill="#333a45">group and the state government said.</text>
+  </g>
+
+  <!-- ============ ROW 3 ============ -->
+  <!-- Card 5: Gambia -->
+  <g>
+    <rect x="28" y="656" width="476" height="226" rx="14" fill="#ffffff" stroke="#d8d0ba" stroke-width="2"/>
+    <rect x="28" y="656" width="476" height="10" rx="5" fill="#1d7a4f"/>
+    <rect x="48" y="678" width="150" height="30" rx="15" fill="#1d7a4f"/>
+    <text x="123" y="699" text-anchor="middle" font-family="'DejaVu Sans',sans-serif" font-size="15" font-weight="bold" letter-spacing="0.5" fill="#ffffff">THE GAMBIA</text>
+    <text x="484" y="706" text-anchor="end" font-family="'DejaVu Serif',serif" font-size="34" font-weight="bold" fill="#1d7a4f">1.15m voters</text>
+    <text x="48" y="752" font-family="'DejaVu Serif',serif" font-size="29" font-weight="bold" fill="#14213d">Barrow seeks a third term</text>
+    <text x="48" y="788" font-family="'DejaVu Serif',serif" font-size="29" font-weight="bold" fill="#14213d">as Gambians cast marbles</text>
+    <text x="48" y="820" font-family="'DejaVu Sans',sans-serif" font-size="19.5" fill="#333a45">The world's only marble ballot: six challengers</text>
+    <text x="48" y="847" font-family="'DejaVu Sans',sans-serif" font-size="19.5" fill="#333a45">face the president amid anger over prices and</text>
+    <text x="48" y="874" font-family="'DejaVu Sans',sans-serif" font-size="19.5" fill="#333a45">jobs. Results are due Sunday night.</text>
+  </g>
+
+  <!-- Card 6: Bitcoin -->
+  <g>
+    <rect x="520" y="656" width="476" height="226" rx="14" fill="#ffffff" stroke="#d8d0ba" stroke-width="2"/>
+    <rect x="520" y="656" width="476" height="10" rx="5" fill="#5b3a9e"/>
+    <rect x="540" y="678" width="132" height="30" rx="15" fill="#5b3a9e"/>
+    <text x="606" y="699" text-anchor="middle" font-family="'DejaVu Sans',sans-serif" font-size="15" font-weight="bold" letter-spacing="0.5" fill="#ffffff">MARKETS</text>
+    <text x="976" y="706" text-anchor="end" font-family="'DejaVu Serif',serif" font-size="34" font-weight="bold" fill="#5b3a9e">−13.8%</text>
+    <text x="540" y="752" font-family="'DejaVu Serif',serif" font-size="29" font-weight="bold" fill="#14213d">Bitcoin crashes to $41,400,</text>
+    <text x="540" y="788" font-family="'DejaVu Serif',serif" font-size="29" font-weight="bold" fill="#14213d">lowest since January 2024</text>
+    <text x="540" y="820" font-family="'DejaVu Sans',sans-serif" font-size="19.5" fill="#333a45">AI-encryption fears, ETF outflows and forced</text>
+    <text x="540" y="847" font-family="'DejaVu Sans',sans-serif" font-size="19.5" fill="#333a45">liquidations hammered crypto in a brutal</text>
+    <text x="540" y="874" font-family="'DejaVu Sans',sans-serif" font-size="19.5" fill="#333a45">weekend sell-off.</text>
+  </g>
+
+  <!-- Also today strip -->
+  <rect x="28" y="892" width="968" height="80" rx="14" fill="#14213d"/>
+  <text x="48" y="920" font-family="'DejaVu Sans',sans-serif" font-size="19" fill="#ffffff"><tspan font-weight="bold" letter-spacing="2" fill="#f2c14e">ALSO TODAY · </tspan>Fort Hood shooter Hasan executed — first US military firing squad since 1945</text>
+  <text x="48" y="946" font-family="'DejaVu Sans',sans-serif" font-size="19" fill="#ffffff">China says it water-cannoned a Philippine vessel · Marchand &amp; Douglass smash swim world records</text>
+
+  <!-- Source line -->
+  <text x="512" y="1002" text-anchor="middle" font-family="'DejaVu Sans',sans-serif" font-size="16" fill="#5a5342">As reported 5 Dec 2026: Reuters · AP · CNN · BBC · CCTV/Xinhua · UKMTO · CENTCOM — tolls as reported that day</text>
+</svg>
